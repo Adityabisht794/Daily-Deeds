@@ -162,6 +162,7 @@ Consistently solving **LeetCode problems**.
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/Adityabisht794/Daily-Deeds/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/Adityabisht794/Daily-Deeds/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Adityabisht794/Daily-Deeds/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Adityabisht794/Daily-Deeds/tree/master/0300-longest-increasing-subsequence) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Adityabisht794/Daily-Deeds/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -499,4 +500,8 @@ Consistently solving **LeetCode problems**.
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/Adityabisht794/Daily-Deeds/tree/master/0380-insert-delete-getrandom-o1) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Adityabisht794/Daily-Deeds/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
